@@ -1,6 +1,5 @@
 ## Objective:
 
-Class ID: 20
 
 The main objective of this tutorial is to understand the concept of REST API in angular.
 
